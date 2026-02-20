@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: pes2ug23cs272-service
+  namespace: pes2ug23cs272-beta
+spec:
+  type: ClusterIP
+  selector:
+    app: nginx   # MUST match pod label
+  ports:
+    - port: 80         # Service port
+      targetPort: 80   # Container port
